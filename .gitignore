@@ -1,0 +1,38 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model files - too large
+intent-model/
+base-model/
+fine-tuned-model/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# PyTorch files
+*.pt
+*.pth
+*.bin
+
+# Large data files
+*.json.gz
+filtered_train.json
+filtered_test.json
+train_data.json
+test_data.json
